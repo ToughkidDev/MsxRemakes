@@ -15,6 +15,7 @@ body:
         - F-1 Spirit Enhanced
         - Vampire Killer Enhanced
         - Thunder Cross (N64)
+        - XEXEX (N64)
         - Other / 기타
     validations:
       required: true
